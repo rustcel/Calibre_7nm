@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnología que consume: energía, chips y sustentabilidad</title>
+<style>
+:root{--navy:#102a43;--blue:#176b87;--teal:#2a9d8f;--mint:#e7f5f2;--paper:#f5f8fb;--ink:#243746;--muted:#607586;--gold:#e9c46a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.68;color:var(--ink);background:var(--paper)}
+header{background:linear-gradient(125deg,#102a43,#176b87 65%,#2a9d8f);color:white;padding:24px 7% 72px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;max-width:1120px;margin:auto}
+.brand{font-weight:800;letter-spacing:.5px}nav a{color:#eaf7f7;text-decoration:none;font-size:.92rem;margin-left:15px}nav a:hover{text-decoration:underline}
+.hero{max-width:1120px;margin:65px auto 0}.eyebrow{text-transform:uppercase;letter-spacing:2px;color:#bde9e2;font-size:.8rem;font-weight:bold}
+h1{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.08;max-width:850px;margin:14px 0 20px}.hero p{font-size:1.15rem;max-width:760px;color:#e4f1f5}
+.hero-photo{display:block;width:100%;max-height:390px;object-fit:cover;border-radius:18px;margin:28px 0 0;box-shadow:0 16px 40px #061b2a55}.figure{margin:24px 0 8px}.figure img{display:block;width:100%;max-height:360px;object-fit:cover;border-radius:13px}.figure figcaption{font-size:.82rem;color:var(--muted);padding:7px 2px}.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:24px 0}.photo-card{margin:0;background:#f3f7f9;border-radius:13px;overflow:hidden}.photo-card img{width:100%;height:190px;object-fit:cover;display:block}.photo-card figcaption{padding:13px 15px;font-size:.9rem;color:#40596a}.tag{display:inline-block;background:#ffffff20;border:1px solid #ffffff50;border-radius:30px;padding:7px 13px;margin:8px 7px 0 0;font-size:.85rem}
+main{max-width:1060px;margin:-35px auto 60px;padding:0 20px}.panel{background:white;border-radius:16px;padding:clamp(22px,4vw,42px);margin:22px 0;box-shadow:0 8px 28px #17324d0c}
+h2{color:var(--navy);font-size:1.8rem;line-height:1.2;margin-top:0}h3{color:var(--blue);margin-bottom:8px}.lead{font-size:1.08rem;color:#41596b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px;margin:22px 0}
+.stat{background:var(--mint);padding:20px;border-radius:12px}.stat strong{display:block;font-size:2rem;color:#126b67;line-height:1.2}.stat span{font-size:.9rem;color:#3d6265}
+.callout{border-left:5px solid var(--teal);background:#eef8f6;padding:17px 20px;margin:20px 0;border-radius:0 10px 10px 0}
+.news{background:#f1f6fa;border-radius:13px;padding:22px}.news small{color:var(--muted);font-weight:bold;text-transform:uppercase;letter-spacing:1px}
+a{color:#126b83}li{margin:7px 0}.steps{counter-reset:item;list-style:none;padding:0}.steps li{counter-increment:item;padding:10px 0 10px 48px;position:relative}.steps li:before{content:counter(item);position:absolute;left:0;top:8px;background:var(--blue);color:white;border-radius:50%;width:32px;height:32px;text-align:center;line-height:32px;font-weight:bold}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;background:#f4f7fa;padding:18px;border-radius:10px}.meta div{padding:6px}.placeholder{color:#9a5a00;background:#fff4d8;padding:2px 5px;border-radius:4px}
+footer{background:var(--navy);color:#d8e6ee;padding:35px 7%;text-align:center}footer p{max-width:850px;margin:8px auto}
+.ref{overflow-wrap:anywhere;font-size:.95rem}.muted{color:var(--muted);font-size:.92rem}
+@media(max-width:650px){nav{align-items:flex-start}nav div:last-child{display:flex;flex-wrap:wrap;gap:8px}nav a{margin:0 10px 0 0}.hero{margin-top:42px}header{padding-bottom:65px}}
+@media print{body{background:white}.panel{box-shadow:none;border:1px solid #ddd;break-inside:avoid}nav{display:none}header{padding:25px}.hero{margin:15px auto}main{margin:0 auto}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand">SUSTENTABILIDAD + TECNOLOGÍA</div><div>
+<a href="#problema">El problema</a><a href="#noticia">Noticia</a><a href="#ingenieria">Ingeniería</a><a href="#soluciones">Soluciones</a><a href="#conclusiones">Conclusiones</a>
+</div></nav>
+<div class="hero">
+<div class="eyebrow">Actividad integradora · Unidad 5</div>
+<h1>Tecnología que consume: energía, centros de datos y fabricación de chips</h1>
+<p>El avance de la inteligencia artificial y de los dispositivos electrónicos depende de una infraestructura tecnológica que necesita grandes cantidades de electricidad. ¿Cómo podemos seguir innovando sin aumentar innecesariamente el impacto ambiental?</p>
+<span class="tag">Sustentabilidad</span><span class="tag">Semiconductores</span><span class="tag">Energía</span><span class="tag">Inteligencia artificial</span>
+<figure class="figure"><img class="hero-photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter.jpg" alt="Pasillo de un centro de datos con servidores" loading="lazy"><figcaption>Centro de datos: infraestructura física que sostiene los servicios digitales. Fotografía: Wil Weterings, Wikimedia Commons (dominio público).</figcaption></figure>
+</div>
+</header>
+<main>
+<section class="panel" id="inicio">
+<h2>Presentación del proyecto</h2>
+<p class="lead">Este proyecto analiza el consumo energético de los centros de datos y su relación con la fabricación de semiconductores. Se busca comprender por qué este problema es importante para el medio ambiente y qué acciones pueden ayudar a que la industria tecnológica sea más sustentable.</p>
+<div class="meta">
+<div><b>Integrantes:</b><br><span class="placeholder">
+Emiliano Rodriguez Salazar N.C. 26130266
+Omar Alberto Ruelas Espinoza N.C. 26130263
+Lezrra Maximiliano Olacio Martínez N.C. 26130609
+Cristian Michel Solis Ceniceros N.C. 26130265
+
+</span></div>
+<div><b>Carrera y grupo:</b><br><span class="placeholder">Ingenieria en Semiconductores Segundo Semestre
+</span></div>
+<div><b>Asignatura:</b><br><span class="placeholder">Desarrollo Sustentable
+</span></div>
+<div><b>Docente:</b><br><span class="placeholder">Elisa Urquizo Barraza
+</span></div>
+</div>
+</section>
+
+<section class="panel" id="problema">
+<h2>1. Descripción del problema</h2>
+<h3>¿En qué consiste?</h3>
+<p>Los centros de datos son instalaciones que contienen servidores, sistemas de almacenamiento y equipos de comunicación que permiten operar servicios como páginas web, plataformas de video, videojuegos en línea, almacenamiento en la nube y herramientas de inteligencia artificial. Estos equipos necesitan electricidad de manera continua y también sistemas de enfriamiento para evitar el sobrecalentamiento.</p>
+<p>Al mismo tiempo, la fabricación de semiconductores requiere maquinaria especializada, ambientes controlados y procesos de alta precisión. La producción de chips utiliza electricidad y agua, entre otros recursos. Por eso, el crecimiento de los servicios digitales tiene relación tanto con la operación de los centros de datos como con la fabricación de los componentes que los hacen funcionar.</p>
+<h3>¿Por qué es importante?</h3>
+<p>La demanda de servicios digitales y de inteligencia artificial está creciendo. Si la infraestructura aumenta sin una planeación energética adecuada, puede ejercer presión sobre las redes eléctricas, elevar la demanda de generación de energía y aumentar las emisiones cuando se utilizan fuentes fósiles. También puede generar impactos locales, especialmente en regiones donde se concentran grandes instalaciones.</p>
+<div class="photo-grid"><figure class="photo-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Datacenter_Server_Racks_(22370909788).jpg" alt="Filas de racks de servidores en un centro de datos" loading="lazy"><figcaption><b>Centros de datos.</b> Los servidores operan continuamente y necesitan refrigeración. Foto: Carl Lender, CC BY 2.0.</figcaption></figure><figure class="photo-card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Silicon_wafer.jpg" alt="Oblea circular de silicio utilizada en la fabricación de chips" loading="lazy"><figcaption><b>Fabricación de chips.</b> Los circuitos se producen sobre obleas de silicio. Foto: Inductiveload, dominio público.</figcaption></figure></div>
+<h3>Relación con la sustentabilidad</h3>
+<p>La sustentabilidad busca satisfacer las necesidades actuales sin comprometer los recursos y las oportunidades de las futuras generaciones. En este caso significa desarrollar tecnología con mayor eficiencia, utilizar energía de fuentes renovables, reducir desperdicios y aprovechar mejor el agua y los materiales utilizados en la producción.</p>
+<div class="callout"><b>Idea central:</b> la tecnología no es completamente “virtual”. Detrás de cada consulta en internet o uso de inteligencia artificial existen equipos físicos, electricidad, sistemas de enfriamiento y componentes electrónicos.</div>
+</section>
+
+<section class="panel" id="noticia">
+<h2>2. Noticia actual relacionada con el tema</h2>
+<div class="news">
+<small>Noticia · Agencia Internacional de Energía · 16 de abril de 2026</small>
+<h3>El consumo eléctrico de los centros de datos aumentó considerablemente en 2025</h3>
+<p>La Agencia Internacional de Energía (IEA) informó que el consumo de electricidad de los centros de datos aumentó un 17 % durante 2025. En los centros de datos enfocados en inteligencia artificial, el crecimiento fue todavía mayor. La organización señala que el consumo eléctrico de los centros de datos podría duplicarse hacia 2030, mientras que el de aquellos enfocados en inteligencia artificial podría triplicarse.</p>
+<p>La noticia también explica que las empresas tecnológicas están buscando distintas alternativas para cubrir esta demanda, entre ellas energías renovables, almacenamiento en baterías y nuevas tecnologías de generación eléctrica. Sin embargo, el crecimiento rápido de estas instalaciones también puede presionar las redes eléctricas y generar preocupaciones sobre el costo de la energía.</p>
+<p><b>Fuente original:</b> <a href="https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions" target="_blank" rel="noopener">International Energy Agency (IEA), 16 de abril de 2026 — Data centre electricity use surged in 2025</a>.</p>
+</div>
+<figure class="figure"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Semiconductor_Wafer_of_Microelectronics.jpg" alt="Oblea de microelectrónica con circuitos integrados" loading="lazy"><figcaption>Oblea de microelectrónica: los semiconductores son componentes esenciales de los servidores y aceleradores de inteligencia artificial. Foto: DrHughManning, Wikimedia Commons (licencia Creative Commons).</figcaption></figure>
+<h3>Relación de la noticia con nuestro proyecto</h3>
+<p>Esta noticia se relaciona directamente con el tema porque muestra que el crecimiento de la inteligencia artificial y de los servicios digitales necesita cada vez más electricidad. Para responder a esa demanda se requieren centros de datos más grandes y equipos más potentes, incluidos procesadores y chips especializados. Por lo tanto, la industria de los semiconductores también debe considerar la eficiencia energética de sus productos y de sus procesos de fabricación.</p>
+<h3>Reflexión del equipo</h3>
+<p>Como equipo consideramos que el desarrollo tecnológico ofrece beneficios importantes para la sociedad, pero no debería avanzar sin tomar en cuenta sus consecuencias ambientales. Nos parece preocupante que el consumo eléctrico crezca tan rápido, especialmente cuando todavía existen regiones donde el acceso a la energía es limitado o donde producir electricidad genera contaminación. La innovación debe ir acompañada de responsabilidad: no basta con fabricar dispositivos más rápidos, también es necesario que consuman menos recursos y que la energía utilizada tenga un menor impacto ambiental.</p>
+</section>
+
+<section class="panel" id="ingenieria">
+<h2>3. Relación con Ingeniería en Semiconductores</h2>
+<h3>Impacto en la industria tecnológica</h3>
+<p>Los semiconductores son la base de los procesadores, memorias, sensores y aceleradores utilizados en computadoras, teléfonos y servidores. La inteligencia artificial necesita chips capaces de procesar grandes cantidades de información. Al aumentar su uso, también crece la necesidad de fabricar, instalar y operar estos componentes en centros de datos.</p>
+<p>La ingeniería en semiconductores participa en el diseño, fabricación, prueba y mejora de estos dispositivos. Sus decisiones pueden influir en el consumo eléctrico durante el funcionamiento del chip, el calor que genera, los materiales requeridos y la eficiencia de los procesos de producción.</p>
+<h3>Consecuencias ambientales y sociales</h3>
+<ul>
+<li><b>Consumo de electricidad:</b> los servidores y equipos de enfriamiento requieren energía constante.</li>
+<li><b>Emisiones:</b> cuando la electricidad procede de combustibles fósiles, la demanda puede contribuir a las emisiones de gases de efecto invernadero.</li>
+<li><b>Uso de agua:</b> la fabricación de chips utiliza agua de alta pureza para limpiar y procesar obleas de silicio.</li>
+<li><b>Presión sobre recursos locales:</b> las instalaciones industriales y centros de datos pueden aumentar la demanda de agua y electricidad de las comunidades cercanas.</li>
+<li><b>Beneficios sociales:</b> la industria también genera empleos, investigación, conectividad y herramientas que pueden mejorar servicios de salud, educación y producción.</li>
+</ul>
+<h3>Relación con la producción y el consumo tecnológico</h3>
+<p>El problema no termina cuando se fabrica un chip. Durante su vida útil, el componente consume energía dentro de los equipos donde se instala. Además, la demanda constante de dispositivos y servidores puede impulsar la extracción de materias primas, la fabricación de nuevos productos y la generación de residuos electrónicos. Por eso, es importante considerar el ciclo de vida completo: diseño, fabricación, uso, mantenimiento y reciclaje.</p>
+<div class="grid">
+<div class="stat"><strong>17 %</strong><span>Aumento del consumo eléctrico de centros de datos en 2025, según la IEA (2026).</span></div>
+<div class="stat"><strong>415 TWh</strong><span>Electricidad consumida por centros de datos en 2024, aproximadamente 1.5 % del total mundial, según la IEA (2025).</span></div>
+<div class="stat"><strong>945 TWh</strong><span>Proyección aproximada de consumo eléctrico de centros de datos para 2030 en el escenario base de la IEA (2025).</span></div>
+</div>
+<p class="muted">Nota: las cifras corresponden a años y publicaciones diferentes. La proyección de 945 TWh procede del informe Energy and AI publicado en abril de 2025; no debe interpretarse como una medición real de 2030.</p>
+</section>
+
+<section class="panel" id="soluciones">
+<h2>4. Propuestas de mejora sustentable</h2>
+<p>Para disminuir el impacto ambiental sin detener el avance tecnológico, proponemos las siguientes acciones:</p>
+<ol class="steps">
+<li><b>Utilizar energía renovable.</b> Los centros de datos y las plantas de fabricación pueden contratar o desarrollar electricidad proveniente de fuentes solares, eólicas u otras fuentes de bajas emisiones, verificando que el suministro sea confiable y adicional cuando sea posible.</li>
+<li><b>Mejorar la eficiencia de los chips y servidores.</b> Diseñar procesadores que realicen más operaciones por cada unidad de energía, optimizar el software y apagar o reducir la actividad de equipos que no se estén utilizando.</li>
+<li><b>Optimizar los sistemas de enfriamiento.</b> Implementar sistemas de refrigeración eficientes, monitoreo térmico y recuperación de calor cuando sea viable para reducir el consumo eléctrico adicional.</li>
+<li><b>Reutilizar y tratar el agua.</b> En la fabricación de semiconductores, recuperar y tratar el agua de los procesos para reutilizarla de manera segura y disminuir la extracción de agua nueva.</li>
+<li><b>Diseñar productos duraderos y reciclables.</b> Facilitar la reparación, actualización y recuperación de materiales para reducir los residuos electrónicos y la necesidad de fabricar reemplazos prematuros.</li>
+</ol>
+<figure class="figure"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Photovoltaic_Panels_Reap_Solar_Energy_on_Farms_(20240809-USDA-RD-DCK-0329).jpg" alt="Vista aérea de un conjunto de paneles solares fotovoltaicos" loading="lazy"><figcaption>La generación solar puede ayudar a suministrar electricidad con menores emisiones. Foto: David Kosling / USDA, dominio público.</figcaption></figure>
+<h3>Estrategias de mitigación</h3>
+<p>Las empresas pueden medir periódicamente su consumo de energía y agua, establecer metas públicas, evaluar sus emisiones y publicar resultados verificables. También pueden elegir ubicaciones para nuevas instalaciones considerando la disponibilidad de energía limpia, agua y capacidad de la red eléctrica, además de consultar a las comunidades afectadas.</p>
+<h3>Soluciones desde la ingeniería</h3>
+<p>Desde la Ingeniería en Semiconductores se puede contribuir mediante el diseño de circuitos de bajo consumo, materiales y procesos de fabricación más eficientes, control preciso de temperatura, mantenimiento preventivo y tecnologías de recuperación de recursos. La innovación debe evaluar tanto el rendimiento del dispositivo como los recursos que necesita para producirse y funcionar.</p>
+</section>
+
+<section class="panel" id="conclusiones">
+<h2>5. Conclusiones</h2>
+<p>Al realizar esta investigación comprendimos que el crecimiento de la tecnología también implica un aumento en el uso de recursos físicos. Los centros de datos permiten que funcionen muchos de los servicios que utilizamos diariamente, pero necesitan grandes cantidades de electricidad y equipos especializados. Además, los semiconductores que hacen posible estas tecnologías requieren procesos industriales que deben ser cada vez más eficientes.</p>
+<p>Consideramos que este tema es importante porque el desarrollo tecnológico y el cuidado del medio ambiente no deberían verse como objetivos opuestos. Es posible seguir innovando si las empresas, los gobiernos y los profesionales toman decisiones responsables, invierten en energías de menor impacto y reducen el desperdicio de materiales y agua.</p>
+<p>En nuestra futura profesión, este aprendizaje nos recuerda que un buen diseño no debe medirse únicamente por su velocidad o capacidad. También debe considerar cuánta energía consume, qué materiales utiliza, cuánto dura y qué sucede con él al terminar su vida útil. Como futuros profesionales de la Ingeniería en Semiconductores, podemos aportar soluciones que combinen innovación, eficiencia y responsabilidad ambiental.</p>
+</section>
+
+<section class="panel" id="referencias">
+<h2>Referencias bibliográficas</h2>
+<ol class="ref">
+<li>International Energy Agency. (2026, 16 de abril). <i>Data centre electricity use surged in 2025, even with tightening bottlenecks driving a scramble for solutions.</i> <a href="https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions" target="_blank" rel="noopener">https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions</a></li>
+<li>International Energy Agency. (2025, 10 de abril). <i>Energy and AI.</i> <a href="https://www.iea.org/reports/energy-and-ai" target="_blank" rel="noopener">https://www.iea.org/reports/energy-and-ai</a></li>
+<li>International Energy Agency. (2025). <i>Energy and AI: Executive summary.</i> <a href="https://www.iea.org/reports/energy-and-ai/executive-summary" target="_blank" rel="noopener">https://www.iea.org/reports/energy-and-ai/executive-summary</a></li>
+<li>No, M. (2025, 5 de agosto). <i>Semiconductor industry faces water, sustainability challenges.</i> Manufacturing Dive. <a href="https://www.manufacturingdive.com/news/semiconductor-chip-ultrapure-water-sustainability/756469/" target="_blank" rel="noopener">https://www.manufacturingdive.com/news/semiconductor-chip-ultrapure-water-sustainability/756469/</a></li>
+<li>Wikimedia Commons. <i>Datacenter.jpg</i> (Wil Weterings, dominio público); <i>Silicon wafer.jpg</i> (Inductiveload, dominio público); <i>Datacenter Server Racks</i> (Carl Lender, CC BY 2.0); <i>Semiconductor Wafer of Microelectronics</i> (DrHughManning, Creative Commons); USDA. <i>Photovoltaic Panels Reap Solar Energy on Farms</i> (David Kosling, dominio público). Enlaces y créditos indicados en cada imagen.</li>
+</ol>
+<p class="muted">Las referencias se consultan como apoyo para el análisis. La noticia principal utilizada corresponde a la IEA y fue publicada dentro del periodo de dos años solicitado en la actividad.</p>
+</section>
+
+<section class="panel">
+<h2>Participación en el foro</h2>
+<p>Una vez publicado el sitio web, el equipo debe compartir su enlace en el foro “Compartiendo nuestro sitio web” de la Unidad 5. Después, cada integrante debe visitar al menos el sitio de otro equipo y dejar un comentario constructivo.</p>
+<h3>Ejemplo de comentario para otro equipo</h3>
+<p>“Me pareció interesante la información que presentaron, especialmente la manera en que relacionaron el tema con la sustentabilidad. El contenido ayuda a comprender que la industria tecnológica tiene beneficios, pero también responsabilidades ambientales. Como sugerencia, podrían agregar algún dato o ejemplo reciente para fortalecer su análisis. En general, el sitio presenta una reflexión importante y está organizado de manera clara”.</p>
+</section>
+</main>
+<footer><p><b>Tecnología que consume: energía, centros de datos y fabricación de chips</b></p><p>Actividad integradora · Sustentabilidad en la industria tecnológica</p><p class="muted">Completar los datos del equipo antes de entregar o publicar el sitio.</p></footer>
+</body>
+</html>
